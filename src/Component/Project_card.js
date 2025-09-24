@@ -14,7 +14,7 @@ const Project_card = (project) => {
           
         </div>
         <div className=''>
-          <img src={img} height={'120px'}/>
+          <img src={img} height={'130px'}/>
         </div>
         <h2>{project?.project?.name}</h2>
         <p>{project?.project?.info}</p>

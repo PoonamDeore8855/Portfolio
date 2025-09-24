@@ -6,8 +6,8 @@ import Project_card from './Component/Project_card'
 const Second = () => {
   return (
     <div className='second_pg'>
-      <h1 className='text'>My Summary....</h1>
-      <p className='p1'>The sun was setting over the horizon, casting a warm orange glow over the landscape. The trees swayed gently in the breeze, their leaves rustling softly. It was a peaceful evening, filled with the sweet scent of blooming flowers and the distant chirping of birds. As the stars began to twinkle in the night sky, the world seemed to slow down, inviting everyone to pause and appreciate the beauty of the moment.</p>
+      <h1 className='text'> Summary....</h1>
+      <p className='p1'>I am a Frontend Developer proficient in HTML, CSS, JavaScript, and React.js,  in creating responsive, interactive, and user-friendly web applications. I specialize in building clean layouts with HTML and CSS, implementing dynamic functionality using JavaScript, and developing reusable components with React. I am skilled in optimizing performance, ensuring cross-browser compatibility, and following best coding practices. I enjoy turning design concepts into functional web experiences and continuously learning new technologies to deliver high-quality solutions.</p>
       <div className='Project_container'>
       {
         DATA?.map((project)=>{
@@ -20,9 +20,9 @@ const Second = () => {
         <div className='tech'>
           <span className='t1' >HTML</span>
           <span className='t1'>CSS</span>
-          <span className='t1'>JavaScript</span>
-          <span className='t1'>React.js</span>
-          <span className='t1'>Node.js</span>
+          <span className='t1'>JAVASCRIPT</span>
+          <span className='t1'>REACT.JS</span>
+          <span className='t1'>NODE.JS</span>
         </div>
       </div>
     </div>
